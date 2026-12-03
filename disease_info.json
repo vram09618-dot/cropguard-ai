@@ -1,0 +1,32 @@
+﻿{
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "disease": "Early Blight (Alternaria solani)",
+    "severity": "Moderate to High",
+    "organic_cure": "Remove infected lower leaves immediately. Spray Neem oil (5 ml per liter of water) or copper-based organic fungicide every 7 days.",
+    "chemical_cure": "Apply Mancozeb 75% WP (2g per liter of water) or Chlorothalonil at early symptom onset.",
+    "prevention": "Avoid overhead watering, ensure proper plant spacing for airflow, and practice 2-year crop rotation.",
+    "voice_kn": "ರೋಗ ಪತ್ತೆ: ಟೊಮೆಟೊ ಅರ್ಲಿ ಬ್ಲೈಟ್. ಸಾವಯವ ಚಿಕಿತ್ಸೆ: ಸೋಂಕಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತಕ್ಷಣ ತೆಗೆದುಹಾಕಿ ಮತ್ತು ಪ್ರತಿ ಏಳು ದಿನಗಳಿಗೊಮ್ಮೆ ಒಂದು ಲೀಟರ್ ನೀರಿಗೆ ಐದು ಮಿಲಿ ಲೀಟರ್ ಬೇವಿನ ಎಣ್ಣೆಯನ್ನು ಸಿಂಪಡಿಸಿ. ರಾಸಾಯನಿಕ ಚಿಕಿತ್ಸೆ: ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ ಎರಡು ಗ್ರಾಂ ಮ್ಯಾಂಕೋಜೆಬ್ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಿ.",
+    "voice_hi": "रोग की पहचान: टमाटर का अर्ली ब्लाइट। जैविक उपचार: संक्रमित निचली पत्तियों को तुरंत हटा दें और हर सात दिन में एक लीटर पानी में पांच मिलीलीटर नीम का तेल मिलाकर छिड़काव करें। रासायनिक उपचार: प्रति लीटर पानी में दो ग्राम मैनकोजेब मिलाकर छिड़काव करें।"
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "disease": "Late Blight (Phytophthora infestans)",
+    "severity": "Critical (Spreads rapidly in cool, wet weather)",
+    "organic_cure": "Destroy severely infected plants immediately (do not compost). Apply Bacillus subtilis bio-fungicide preventatively.",
+    "chemical_cure": "Spray Metalaxyl + Mancozeb (2.5g per liter of water) immediately upon spotting water-soaked lesions.",
+    "prevention": "Use certified disease-free seeds and avoid planting tomatoes near potatoes.",
+    "voice_kn": "ರೋಗ ಪತ್ತೆ: ಟೊಮೆಟೊ ಲೇಟ್ ಬ್ಲೈಟ್. ಇದು ತೀವ್ರವಾದ ರೋಗವಾಗಿದೆ. ಸಾವಯವ ಚಿಕಿತ್ಸೆ: ತೀವ್ರವಾಗಿ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ನಾಶಪಡಿಸಿ ಮತ್ತು ಬ್ಯಾಸಿಲಸ್ ಸಬ್ಟಿಲಿಸ್ ಜೈವಿಕ ಶಿಲೀಂಧ್ರನಾಶಕವನ್ನು ಬಳಸಿ. ರಾಸಾಯನಿಕ ಚಿಕಿತ್ಸೆ: ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ ಎರಡುವರೆ ಗ್ರಾಂ ಮೆಟಾಲಾಕ್ಸಿಲ್ ಮತ್ತು ಮ್ಯಾಂಕೋಜೆಬ್ ಮಿಶ್ರಣವನ್ನು ಸಿಂಪಡಿಸಿ.",
+    "voice_hi": "रोग की पहचान: टमाटर का लेट ब्लाइट। यह एक गंभीर रोग है। जैविक उपचार: गंभीर रूप से संक्रमित पौधों को तुरंत नष्ट कर दें और बैसिलस सबटिलिस जैव-फफूंदनाशी का छिड़काव करें। रासायनिक उपचार: प्रति लीटर पानी में ढाई ग्राम मेटालैक्सिल और मैनकोजेब मिलाकर तुरंत छिड़काव करें।"
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "disease": "Healthy Leaf",
+    "severity": "None",
+    "organic_cure": "No treatment required. Continue regular organic compost feeding.",
+    "chemical_cure": "No chemical spray needed.",
+    "prevention": "Maintain balanced NPK nutrition, consistent drip irrigation, and weekly leaf inspection.",
+    "voice_kn": "ನಿಮ್ಮ ಟೊಮೆಟೊ ಎಲೆ ಸಂಪೂರ್ಣವಾಗಿ ಆರೋಗ್ಯವಾಗಿದೆ. ಯಾವುದೇ ಔಷಧಿ ಸಿಂಪಡಣೆಯ ಅಗತ್ಯವಿಲ್ಲ. ನಿಯಮಿತವಾಗಿ ಸಾವಯವ ಗೊಬ್ಬರ ಮತ್ತು ಹನಿ ನೀರಾವರಿಯನ್ನು ಮುಂದುವರಿಸಿ.",
+    "voice_hi": "आपकी टमाटर की पत्ती पूरी तरह स्वस्थ है। किसी भी दवा के छिड़काव की आवश्यकता नहीं है। नियमित रूप से जैविक खाद और ड्रिप सिंचाई जारी रखें।"
+  }
+}
